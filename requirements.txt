@@ -1,0 +1,6 @@
+litellm>=1.74.0
+notebook>=7.4.0
+ipykernel>=6.29.5
+jupyterlab>=4.4.0
+dotenv>=0.9.9
+
